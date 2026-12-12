@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "t": "Capítulo 1: A fazendinha",
+  "f": "videos/cap-01.mp4"
+ },
+ {
+  "t": "Capítulo 2: A lagoa",
+  "f": "videos/cap-02.mp4"
+ },
+ {
+  "t": "Capítulo 3: O fundo do mar",
+  "f": "videos/cap-03.mp4"
+ },
+ {
+  "t": "Capítulo 4: O safari",
+  "f": "videos/cap-04.mp4"
+ },
+ {
+  "t": "Capítulo 5: O jardim das cores",
+  "f": "videos/cap-05.mp4"
+ },
+ {
+  "t": "Capítulo 6: Esconde-esconde na floresta",
+  "f": "videos/cap-06.mp4"
+ },
+ {
+  "t": "Capítulo 7: A terra da neve",
+  "f": "videos/cap-07.mp4"
+ },
+ {
+  "t": "Capítulo 8: Um dia na praia",
+  "f": "videos/cap-08.mp4"
+ },
+ {
+  "t": "Capítulo 9: Bi-bi! A cidade",
+  "f": "videos/cap-09.mp4"
+ },
+ {
+  "t": "Capítulo 10: Boa noite, Lili",
+  "f": "videos/cap-10.mp4"
+ }
+]
